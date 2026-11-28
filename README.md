@@ -33,8 +33,8 @@ Here are some projects I have worked on during my studies:
 
 ### 📫 Connect With Me
 
-- LinkedIn: [Your LinkedIn Profile URL](YOUR_LINKEDIN_URL)
-- GitHub: [Your GitHub Profile](YOUR_GITHUB_USERNAME)
+- LinkedIn: https://www.linkedin.com/in/yughi-shifa/
+- GitHub: https://github.com/yughishifa
 
 ---
 
